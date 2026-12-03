@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --color-surface: #f6f3ec;
+  --color-surface-elevated: #efece3;
+  --color-surface-card: #faf8f4;
+  --color-ink: #161b18;
+  --color-ink-muted: #4a544e;
+  --color-border: rgba(22, 27, 24, 0.14);
+  --color-border-strong: rgba(22, 27, 24, 0.28);
+  --color-accent: #9e3b24;
+  --color-forest: #1f513f;
+  --color-ochre: #7c4d25;
+  --color-slate-academic: #234b61;
+  --color-era-accent: #7c4d25;
+}
+
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(158, 59, 36, 0.18);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
